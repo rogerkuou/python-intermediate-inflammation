@@ -33,6 +33,7 @@ def daily_min(data):
     return np.min(data, axis=0)
 
 
+# A small change
 def s_dev(data):
     """Computes and returns standard deviation for data."""
     mmm = np.mean(data, axis=0)
